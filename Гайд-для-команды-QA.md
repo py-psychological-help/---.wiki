@@ -1,5 +1,7 @@
 [Гайд для команды QA](https://disk.yandex.ru/i/Ntkz1KPbVeuzSA)
+
 [Чек-лист для проверки тест-плана](https://disk.yandex.ru/i/zt3BLVgtn8JQKg)
+
 [Чек_листы_для_проверки_баг_репортов](https://disk.yandex.ru/i/yYxS7fM6JWtE2g)
 
 
